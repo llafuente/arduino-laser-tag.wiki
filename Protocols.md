@@ -1,1 +1,1 @@
-[Miles tag](http://www.lasertagparts.com/mtformat-2.htm)
+[Miles tag](http://www.lasertagparts.com/mtformat-2.htm) - 56 KHz
