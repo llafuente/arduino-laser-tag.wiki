@@ -1,12 +1,16 @@
 ## TSAL6200
 [0.358 x 25](http://es.rs-online.com/web/p/leds-ir/6997635/)
+
 [doc](http://docs-europe.electrocomponents.com/webdocs/0df4/0900766b80df46d5.pdf)
-17º - 500mw
+
+17º - 500mw - 950nm
 
 ## TSAL6100
 [0.358 x 25](http://es.rs-online.com/web/p/leds-ir/6997626/)
+
 [doc](http://docs-europe.electrocomponents.com/webdocs/0e1b/0900766b80e1b0e6.pdf)
-10º - 650mw
+
+10º - 650mw  - 950nm
 
 
 ## list
