@@ -8,3 +8,6 @@
 [Bipolar H-Bridge Motor Circuit](http://www.robotroom.com/BipolarHBridge2.html)
 
 [H-Bridge-on-a-Breadboard](http://www.instructables.com/id/H-Bridge-on-a-Breadboard/)
+
+
+[Using a Transistor to Control High Current Loads with an Arduino](https://itp.nyu.edu/physcomp/labs/motors-and-transistors/using-a-transistor-to-control-high-current-loads-with-an-arduino/)
