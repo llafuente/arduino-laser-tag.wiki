@@ -22,3 +22,13 @@
 * National Semi LMC555
 * Texas Instruments TLC555
 * Maxim ICM7555 
+
+[IR remote control](http://www.atv-projects.com/IR_Remote_Control.html)
+* IC1 NE555
+
+
+[Pulsed Infrared Sensors](http://www.trainelectronics.com/artcles/PulsedIR/index.htm)
+
+[http://www.electro-tech-online.com/threads/ir-emitter-at-38khz.94119/](http://www.electro-tech-online.com/threads/ir-emitter-at-38khz.94119/)
+
+[http://www.electroschematics.com/5327/crystal-controlled-38-khz-ir-transmitter/](http://www.electroschematics.com/5327/crystal-controlled-38-khz-ir-transmitter/)
