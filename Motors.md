@@ -1,0 +1,1 @@
+[DIY shield H-bridge](http://www.instructables.com/id/DIY-Arduino-Motor-Shield-L298N-Chip-2-4-Amps-/?ALLSTEPS)
