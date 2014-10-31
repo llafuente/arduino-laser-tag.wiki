@@ -1,0 +1,1 @@
+[undestanding lipo batteries](http://www.rogershobbycenter.com/lipoguide/)
