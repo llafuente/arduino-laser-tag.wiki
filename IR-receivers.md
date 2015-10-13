@@ -4,6 +4,8 @@
 [tested range 63m](http://www.robotroom.com/PNA4602M-Replacement-1.html)
 45º
 
+## TSOP34856
+
 
 # lists
 
