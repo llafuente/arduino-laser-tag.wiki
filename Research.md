@@ -1,4 +1,8 @@
-Arduino boards
+## Math
+
+Before start your calculations, learn.
+
+http://lasertagparts.com/forum/index.php?PHPSESSID=j13lv5uudopg49jq43mshq4585&topic=337.msg1862#msg1862
 
 ## Emitter: Infrared LED (irLEDs)
 
