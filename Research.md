@@ -1,7 +1,6 @@
 Arduino boards
 
-## Weapon
-Infrared LED (irLEDs)
+## Emitter: Infrared LED (irLEDs)
 
 |model|power|voltage|wavelength|half angle|prices|
 |---|---|---|---|---|---|
@@ -18,7 +17,7 @@ Things to consider
 
 [More high power to research](http://www.digikey.es/product-search/en?pv722=108&pv722=330&pv722=150&pv722=167&FV=fff40008%2Cfff80028%2C89c0001%2C89c0002%2C89c0003%2C89c0004%2C89c0005%2C89c0040%2C89c004f%2C89c0051%2C89c00f6%2C89c0122&mnonly=0&newproducts=0&ColumnSort=0&page=1&quantity=0&ptm=0&fid=0&pageSize=25)
 
-## recievers
+## Recievers
 
 |model|distance|Current|voltage|
 |---|---|---|---|
@@ -43,3 +42,8 @@ TSAL6100 example
     Beam diameter at lens (mm): 21.970341796274734
     % wasted: 0.13481001693302907
     Is lens suitable? Yes
+
+### Buy lenses
+
+* https://www.surplusshed.com
+  * L5865 PCX 12.5 mm 35 mm $4.50 -> % wasted: 1.2568908032596137
